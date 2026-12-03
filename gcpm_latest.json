@@ -1,27 +1,21 @@
 {
-  "update_time": "2026-12-02 16:33",
-  "data_date": "2026-12-02",
-  "gcp_score": 0.8,
-  "pci_score": 2.25,
-  "pci_z_score": 1.19,
-  "spy_price": 731.19,
+  "update_time": "2026-12-03 20:50",
+  "data_date": "2026-12-03",
+  "gcp_score": 0.74,
+  "pci_score": 2.15,
+  "pci_z_score": 0.96,
+  "spy_price": 735.44,
   "details": [
     {
       "code": "P_USD",
       "name": "美元池壓力",
-      "value": 1.98,
+      "value": 2.11,
       "status": "tight"
     },
     {
       "code": "P_TWD",
       "name": "台幣/地緣",
-      "value": 1.96,
-      "status": "tight"
-    },
-    {
-      "code": "P_METAL",
-      "name": "貴金屬/黃金",
-      "value": 1.75,
+      "value": 1.79,
       "status": "tight"
     },
     {
@@ -33,37 +27,43 @@
     {
       "code": "P_CRYPTO",
       "name": "加密貨幣",
-      "value": 1.49,
+      "value": 1.56,
+      "status": "tight"
+    },
+    {
+      "code": "P_METAL",
+      "name": "貴金屬/黃金",
+      "value": 1.54,
       "status": "tight"
     },
     {
       "code": "P_JPY",
       "name": "日圓套息",
-      "value": -1.06,
+      "value": -1.12,
       "status": "loose"
     },
     {
       "code": "P_KRW",
       "name": "韓元/風險",
-      "value": 0.67,
-      "status": "neutral"
-    },
-    {
-      "code": "P_EUR",
-      "name": "歐元區",
-      "value": 0.11,
-      "status": "neutral"
-    },
-    {
-      "code": "P_AUD",
-      "name": "澳幣/原物料",
-      "value": 0.04,
+      "value": 0.41,
       "status": "neutral"
     },
     {
       "code": "P_CNH",
       "name": "中國/人民幣",
-      "value": -0.02,
+      "value": -0.24,
+      "status": "neutral"
+    },
+    {
+      "code": "P_AUD",
+      "name": "澳幣/原物料",
+      "value": -0.06,
+      "status": "neutral"
+    },
+    {
+      "code": "P_EUR",
+      "name": "歐元區",
+      "value": -0.04,
       "status": "neutral"
     }
   ]
