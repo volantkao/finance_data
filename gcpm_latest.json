@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-05 02:45",
+  "update_time": "2026-12-06 02:01",
   "data_date": "2026-12-04",
-  "gcp_score": 0.63,
+  "gcp_score": 0.64,
   "pci_score": 2.36,
   "pci_z_score": 1.34,
   "spy_price": 735.62,
@@ -33,7 +33,7 @@
     {
       "code": "P_METAL",
       "name": "貴金屬/黃金",
-      "value": 1.38,
+      "value": 1.4,
       "status": "tight"
     },
     {
@@ -51,7 +51,7 @@
     {
       "code": "P_KRW",
       "name": "韓元/風險",
-      "value": 0.18,
+      "value": 0.22,
       "status": "neutral"
     },
     {
@@ -63,7 +63,7 @@
     {
       "code": "P_AUD",
       "name": "澳幣/原物料",
-      "value": -0.11,
+      "value": -0.09,
       "status": "neutral"
     }
   ]
