@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-12-05 05:58:26",
+        "generated_at": "2026-12-06 05:47:06",
         "data_source": "Yahoo Finance (SPY/^VIX/^TNX/JPY=X) + FRED (IRLTLT01JPM156N, STLFSI4)",
         "model": "LVII (aligned with monitor_advanced.py)",
         "event_rule": "start: stage enters S3/S4; end: first day stage falls below S3"
