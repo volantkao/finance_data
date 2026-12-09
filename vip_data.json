@@ -1,54 +1,50 @@
 {
-    "last_updated": "2026-12-08 07:11:32",
+    "last_updated": "2026-12-09 05:58:27",
     "market_data": {
-        "jp_10y": 2.689,
-        "us_3m": 4.23,
+        "jp_10y": 2.651,
+        "us_3m": 4.26,
         "jp_3m": 1.681,
         "sofr": 3.91,
         "iorb": 3.9,
-        "sofr_date": "2026-12-04"
+        "sofr_date": "2026-12-07"
     },
     "risk_indicators": {
-        "high_yield_oas": 3.55,
+        "high_yield_oas": 3.63,
         "baa_spread": 1.56,
         "financial_stress": -0.14,
         "srf_usage": 0.0,
-        "srf_date": "2026-12-07"
+        "srf_date": "2026-12-08"
     },
     "z_score": {
-        "value": -1.62,
-        "mean": 1.6037,
-        "std": 0.1713,
+        "value": -1.72,
+        "mean": 1.6043,
+        "std": 0.1705,
         "status": "Normal",
         "details": {
-            "w5000": 72240.0,
+            "w5000": 72573.0,
             "m2": 23532.8,
-            "ratio": 1.326
+            "ratio": 1.3106
         },
         "history_debug": [
-            "S:72240 | M2:23533",
-            "R:1.3260 (Mean:1.60)"
+            "S:72573 | M2:23533",
+            "R:1.3106 (Mean:1.60)"
         ]
     },
     "client_side_params": {
         "market_vuln": {
             "m2_supply": 23532.8,
-            "jgb_10y": 2.689,
-            "hist_mean": 1.6037352020659883,
-            "hist_std": 0.1713104553076336
+            "jgb_10y": 2.651,
+            "hist_mean": 1.604259440144891,
+            "hist_std": 0.1705210999303655
         },
         "vol_stress": {
-            "hv_mean": 6.7456,
-            "hv_std": 3.5335,
-            "slope_mean": -0.0217,
-            "slope_std": 1.3135,
-            "yesterday_hv": 3.989
+            "hv_mean": 6.7249,
+            "hv_std": 3.5301,
+            "slope_mean": -0.0212,
+            "slope_std": 1.3137,
+            "yesterday_hv": 4.6096
         },
         "spread_history_150d": [
-            {
-                "date": "2026-05-05",
-                "spread": 1.7634
-            },
             {
                 "date": "2026-05-06",
                 "spread": 1.7028
@@ -463,195 +459,199 @@
             },
             {
                 "date": "2026-10-02",
-                "spread": 2.523
+                "spread": 2.5235
             },
             {
                 "date": "2026-10-05",
-                "spread": 2.5599
+                "spread": 2.562
             },
             {
                 "date": "2026-10-06",
-                "spread": 2.5189
+                "spread": 2.5215
             },
             {
                 "date": "2026-10-07",
-                "spread": 2.5278
+                "spread": 2.531
             },
             {
                 "date": "2026-10-08",
-                "spread": 2.4828
+                "spread": 2.4866
             },
             {
                 "date": "2026-10-09",
-                "spread": 2.4968
+                "spread": 2.5011
             },
             {
                 "date": "2026-10-12",
-                "spread": 2.4957
+                "spread": 2.5016
             },
             {
                 "date": "2026-10-13",
-                "spread": 2.4736
+                "spread": 2.4801
             },
             {
                 "date": "2026-10-14",
-                "spread": 2.4476
+                "spread": 2.4546
             },
             {
                 "date": "2026-10-15",
-                "spread": 2.3476
+                "spread": 2.3551
             },
             {
                 "date": "2026-10-16",
-                "spread": 2.3576
+                "spread": 2.3656
             },
             {
                 "date": "2026-10-19",
-                "spread": 2.3985
+                "spread": 2.4081
             },
             {
                 "date": "2026-10-20",
-                "spread": 2.3804
+                "spread": 2.3906
             },
             {
                 "date": "2026-10-21",
-                "spread": 2.4104
+                "spread": 2.4211
             },
             {
                 "date": "2026-10-22",
-                "spread": 2.2184
+                "spread": 2.2297
             },
             {
                 "date": "2026-10-23",
-                "spread": 2.2544
+                "spread": 2.2662
             },
             {
                 "date": "2026-10-26",
-                "spread": 2.2553
+                "spread": 2.2687
             },
             {
                 "date": "2026-10-27",
-                "spread": 2.2632
+                "spread": 2.2772
             },
             {
                 "date": "2026-10-28",
-                "spread": 2.3162
+                "spread": 2.3307
             },
             {
                 "date": "2026-10-29",
-                "spread": 2.2612
+                "spread": 2.2762
             },
             {
                 "date": "2026-10-30",
-                "spread": 2.2021
+                "spread": 2.2177
             },
             {
                 "date": "2026-11-02",
-                "spread": 2.1701
+                "spread": 2.1872
             },
             {
                 "date": "2026-11-03",
-                "spread": 2.229
+                "spread": 2.2467
             },
             {
                 "date": "2026-11-04",
-                "spread": 2.172
+                "spread": 2.1902
             },
             {
                 "date": "2026-11-05",
-                "spread": 2.116
+                "spread": 2.1348
             },
             {
                 "date": "2026-11-06",
-                "spread": 2.1389
+                "spread": 2.1583
             },
             {
                 "date": "2026-11-09",
-                "spread": 2.1469
+                "spread": 2.1678
             },
             {
                 "date": "2026-11-10",
-                "spread": 2.2668
+                "spread": 2.2883
             },
             {
                 "date": "2026-11-11",
-                "spread": 2.2828
+                "spread": 2.3048
             },
             {
                 "date": "2026-11-12",
-                "spread": 2.3888
+                "spread": 2.4113
             },
             {
                 "date": "2026-11-13",
-                "spread": 2.4407
+                "spread": 2.4638
             },
             {
                 "date": "2026-11-16",
-                "spread": 2.4106
+                "spread": 2.4353
             },
             {
                 "date": "2026-11-17",
-                "spread": 2.3936
+                "spread": 2.4188
             },
             {
                 "date": "2026-11-18",
-                "spread": 2.3576
+                "spread": 2.3833
             },
             {
                 "date": "2026-11-19",
-                "spread": 2.3446
+                "spread": 2.3709
             },
             {
                 "date": "2026-11-20",
-                "spread": 2.2055
+                "spread": 2.2324
             },
             {
                 "date": "2026-11-23",
-                "spread": 2.2144
+                "spread": 2.2429
             },
             {
                 "date": "2026-11-24",
-                "spread": 2.2014
+                "spread": 2.2304
             },
             {
                 "date": "2026-11-25",
-                "spread": 2.1464
+                "spread": 2.1759
             },
             {
                 "date": "2026-11-27",
-                "spread": 2.2363
+                "spread": 2.2669
             },
             {
                 "date": "2026-11-30",
-                "spread": 2.2262
+                "spread": 2.2584
             },
             {
                 "date": "2026-12-01",
-                "spread": 2.3582
+                "spread": 2.3909
             },
             {
                 "date": "2026-12-02",
-                "spread": 2.3812
+                "spread": 2.4144
             },
             {
                 "date": "2026-12-03",
-                "spread": 2.3821
+                "spread": 2.416
             },
             {
                 "date": "2026-12-04",
-                "spread": 2.3291
+                "spread": 2.3635
             },
             {
                 "date": "2026-12-07",
-                "spread": 2.314
+                "spread": 2.35
+            },
+            {
+                "date": "2026-12-08",
+                "spread": 2.3515
             }
         ],
         "gray_rhino_ingredients": {
-            "pvd": -3.35,
+            "pvd": -3.02,
             "vpd": 1.36,
-            "csd": 1.28,
-            "lf": 1.17,
-            "ttd_slope": -0.2406
+            "csd": 1.27,
+            "lf": 0.11,
+            "ttd_slope": -0.2172
         },
         "stlfsi_z_params": {
             "current": -0.143,
@@ -659,9 +659,9 @@
             "std": 0.2261
         },
         "move_z_params": {
-            "current": 94.25,
-            "mean": 96.5,
-            "std": 8.37
+            "current": 93.51,
+            "mean": 96.69,
+            "std": 8.16
         }
     }
 }
