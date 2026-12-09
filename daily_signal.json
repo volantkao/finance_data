@@ -1,18 +1,18 @@
 {
-    "update_time": "2026-12-08 19:45",
+    "update_time": "2026-12-09 22:44",
     "signals": {
         "0050.TW": {
             "market_status": "多單持有",
-            "signal_strength": "2/5",
+            "signal_strength": "1/5",
             "ranking_method": "SHARPE",
             "top5_strategies": [
                 {
                     "strategy_name": "bias45創20日高",
-                    "cumulative_return_3y": "177.86%",
-                    "sharpe_ratio": "2.27",
+                    "cumulative_return_3y": "164.17%",
+                    "sharpe_ratio": "2.12",
                     "current_signal": 1,
                     "status": "HOLD",
-                    "trigger_price_note": "Steady"
+                    "trigger_price_note": "SELL if Close < 82.17 (or >)"
                 },
                 {
                     "strategy_name": "kd 8133與前日差5",
@@ -21,14 +21,6 @@
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
-                },
-                {
-                    "strategy_name": "aroonup(14)",
-                    "cumulative_return_3y": "171.34%",
-                    "sharpe_ratio": "2.08",
-                    "current_signal": 1,
-                    "status": "HOLD",
-                    "trigger_price_note": "SELL if Close < 82.49 (or >)"
                 },
                 {
                     "strategy_name": "c cr ma60 1_",
@@ -45,6 +37,14 @@
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
+                },
+                {
+                    "strategy_name": "ppo cr 0 ",
+                    "cumulative_return_3y": "205.73%",
+                    "sharpe_ratio": "1.98",
+                    "current_signal": 0,
+                    "status": "EMPTY",
+                    "trigger_price_note": "Steady"
                 }
             ]
         },
@@ -55,43 +55,43 @@
             "top5_strategies": [
                 {
                     "strategy_name": "c cr ma60",
-                    "cumulative_return_3y": "48.67%",
-                    "sharpe_ratio": "1.66",
+                    "cumulative_return_3y": "48.03%",
+                    "sharpe_ratio": "1.65",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 755.38"
+                    "trigger_price_note": "BUY if Close > 755.82"
                 },
                 {
                     "strategy_name": "c大於ema50 100",
-                    "cumulative_return_3y": "65.84%",
-                    "sharpe_ratio": "1.57",
+                    "cumulative_return_3y": "65.13%",
+                    "sharpe_ratio": "1.56",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 748.09"
+                    "trigger_price_note": "BUY if Close > 748.51"
+                },
+                {
+                    "strategy_name": "kd81-5 cr 50",
+                    "cumulative_return_3y": "69.34%",
+                    "sharpe_ratio": "1.55",
+                    "current_signal": 0,
+                    "status": "EMPTY",
+                    "trigger_price_note": "BUY if Close > 755.82"
                 },
                 {
                     "strategy_name": "cci(42)大小0 a",
-                    "cumulative_return_3y": "70.07%",
-                    "sharpe_ratio": "1.56",
+                    "cumulative_return_3y": "69.34%",
+                    "sharpe_ratio": "1.55",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
                 },
                 {
                     "strategy_name": "kd81-5大小50",
-                    "cumulative_return_3y": "70.07%",
-                    "sharpe_ratio": "1.56",
+                    "cumulative_return_3y": "69.34%",
+                    "sharpe_ratio": "1.55",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 746.63"
-                },
-                {
-                    "strategy_name": "kd81-5 cr 50",
-                    "cumulative_return_3y": "70.07%",
-                    "sharpe_ratio": "1.56",
-                    "current_signal": 0,
-                    "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 746.63"
+                    "trigger_price_note": "BUY if Close > 755.82"
                 }
             ]
         },
@@ -102,40 +102,40 @@
             "top5_strategies": [
                 {
                     "strategy_name": "mao 45大小0",
-                    "cumulative_return_3y": "116.25%",
-                    "sharpe_ratio": "1.54",
+                    "cumulative_return_3y": "119.18%",
+                    "sharpe_ratio": "1.57",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
                 },
                 {
                     "strategy_name": "c大於ma60",
-                    "cumulative_return_3y": "119.38%",
-                    "sharpe_ratio": "1.46",
+                    "cumulative_return_3y": "122.35%",
+                    "sharpe_ratio": "1.49",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
                 },
                 {
                     "strategy_name": "c cr ma8-21-55",
-                    "cumulative_return_3y": "108.09%",
-                    "sharpe_ratio": "1.45",
+                    "cumulative_return_3y": "110.90%",
+                    "sharpe_ratio": "1.48",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 366.32"
+                    "trigger_price_note": "BUY if Close > 365.84"
                 },
                 {
-                    "strategy_name": "cci(42)7日內大小200 0",
-                    "cumulative_return_3y": "96.40%",
-                    "sharpe_ratio": "1.43",
+                    "strategy_name": "rsi(42)大小503日",
+                    "cumulative_return_3y": "108.81%",
+                    "sharpe_ratio": "1.44",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
                 },
                 {
-                    "strategy_name": "rsi(42)大小503日",
-                    "cumulative_return_3y": "106.02%",
-                    "sharpe_ratio": "1.41",
+                    "strategy_name": "cci(42)7日內大小200 0",
+                    "cumulative_return_3y": "96.40%",
+                    "sharpe_ratio": "1.43",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
@@ -149,15 +149,15 @@
             "top5_strategies": [
                 {
                     "strategy_name": "c cr ma8-21-55",
-                    "cumulative_return_3y": "566.58%",
-                    "sharpe_ratio": "0.58",
+                    "cumulative_return_3y": "602.40%",
+                    "sharpe_ratio": "0.59",
                     "current_signal": 1,
                     "status": "HOLD",
-                    "trigger_price_note": "SELL if Close < 10.17 (or >)"
+                    "trigger_price_note": "SELL if Close < 10.13 (or >)"
                 },
                 {
                     "strategy_name": "ppo cr 0 ",
-                    "cumulative_return_3y": "543.29%",
+                    "cumulative_return_3y": "577.85%",
                     "sharpe_ratio": "0.58",
                     "current_signal": 1,
                     "status": "HOLD",
@@ -165,15 +165,15 @@
                 },
                 {
                     "strategy_name": "短期多空排列",
-                    "cumulative_return_3y": "540.83%",
+                    "cumulative_return_3y": "575.27%",
                     "sharpe_ratio": "0.58",
                     "current_signal": 1,
                     "status": "HOLD",
-                    "trigger_price_note": "SELL if Close < 10.17 (or >)"
+                    "trigger_price_note": "SELL if Close < 10.13 (or >)"
                 },
                 {
                     "strategy_name": "ppo大小0 ",
-                    "cumulative_return_3y": "535.56%",
+                    "cumulative_return_3y": "569.71%",
                     "sharpe_ratio": "0.58",
                     "current_signal": 1,
                     "status": "HOLD",
@@ -181,11 +181,11 @@
                 },
                 {
                     "strategy_name": "c大小ma8-21-55",
-                    "cumulative_return_3y": "533.44%",
+                    "cumulative_return_3y": "567.47%",
                     "sharpe_ratio": "0.58",
                     "current_signal": 1,
                     "status": "HOLD",
-                    "trigger_price_note": "SELL if Close < 10.17 (or >)"
+                    "trigger_price_note": "SELL if Close < 10.13 (or >)"
                 }
             ]
         },
@@ -232,7 +232,7 @@
                     "sharpe_ratio": "0.61",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 31.78"
+                    "trigger_price_note": "BUY if Close > 31.82"
                 }
             ]
         }
