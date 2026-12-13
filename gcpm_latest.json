@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-12 10:52",
+  "update_time": "2026-12-13 08:58",
   "data_date": "2026-12-11",
   "gcp_score": 0.2,
   "pci_score": 2.27,
@@ -63,7 +63,7 @@
     {
       "code": "P_AUD",
       "name": "澳幣/原物料",
-      "value": -0.14,
+      "value": -0.15,
       "status": "neutral"
     }
   ]
