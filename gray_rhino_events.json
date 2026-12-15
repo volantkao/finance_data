@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-12-14 12:24:21",
+        "generated_at": "2026-12-15 18:17:09",
         "data_source": "Yahoo Finance (SPY/^VIX/^TNX/JPY=X) + FRED (IRLTLT01JPM156N, STLFSI4)",
         "model": "LVII (aligned with monitor_advanced.py)",
         "event_rule": "start: stage enters S3/S4; end: first day stage falls below S3"
@@ -1442,7 +1442,7 @@
                 "look_ahead_days": 90,
                 "window_complete": false,
                 "max_drawdown_pct": -11.25,
-                "final_return_pct": -9.25,
+                "final_return_pct": -10.74,
                 "is_falling_knife": true
             }
         },
@@ -1459,9 +1459,9 @@
             "risk_realized_period": {
                 "look_ahead_days": 90,
                 "window_complete": false,
-                "max_drawdown_pct": -4.79,
-                "final_return_pct": -4.54,
-                "is_falling_knife": false
+                "max_drawdown_pct": -6.11,
+                "final_return_pct": -6.11,
+                "is_falling_knife": true
             }
         }
     ]
