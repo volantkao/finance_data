@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-15 04:01",
+    "update_time": "2026-12-16 03:10",
     "signals": {
         "0050.TW": {
             "market_status": "多單持有",
@@ -70,6 +70,14 @@
                     "trigger_price_note": "BUY if Close > 744.63"
                 },
                 {
+                    "strategy_name": "cci(42)大小0 a",
+                    "cumulative_return_3y": "65.10%",
+                    "sharpe_ratio": "1.48",
+                    "current_signal": 0,
+                    "status": "EMPTY",
+                    "trigger_price_note": "Steady"
+                },
+                {
                     "strategy_name": "kd81-5大小50",
                     "cumulative_return_3y": "65.10%",
                     "sharpe_ratio": "1.48",
@@ -79,14 +87,6 @@
                 },
                 {
                     "strategy_name": "kd81-5 cr 50",
-                    "cumulative_return_3y": "65.10%",
-                    "sharpe_ratio": "1.48",
-                    "current_signal": 0,
-                    "status": "EMPTY",
-                    "trigger_price_note": "Steady"
-                },
-                {
-                    "strategy_name": "cci(42)大小0 a",
                     "cumulative_return_3y": "65.10%",
                     "sharpe_ratio": "1.48",
                     "current_signal": 0,
