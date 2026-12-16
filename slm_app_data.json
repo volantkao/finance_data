@@ -2,8 +2,8 @@
   "date": "2026-12-16",
   "market_status": {
     "retail_z": NaN,
-    "short_margin_z": 0.57,
-    "short_margin_ratio_percent": 2.41
+    "short_margin_z": 0.18,
+    "short_margin_ratio_percent": 1.99
   },
   "yuna_insight": {
     "mood": "chill",
@@ -14,38 +14,38 @@
     {
       "code": "TW_SHIP",
       "name": "航運",
-      "pressure_score": -0.28,
-      "pressure_delta_5d": -0.08
+      "pressure_score": -0.36,
+      "pressure_delta_5d": -0.16
     },
     {
       "code": "KING_TSMC",
       "name": "台積電",
-      "pressure_score": 0.13,
-      "pressure_delta_5d": -0.15
+      "pressure_score": 0.05,
+      "pressure_delta_5d": -0.23
     },
     {
       "code": "KING_FOX",
       "name": "鴻海",
-      "pressure_score": 0.15,
-      "pressure_delta_5d": -0.5
+      "pressure_score": 0.1,
+      "pressure_delta_5d": -0.55
     },
     {
       "code": "TW_POWER",
       "name": "重電綠能",
-      "pressure_score": 0.33,
-      "pressure_delta_5d": -0.64
-    },
-    {
-      "code": "TW_IC",
-      "name": "IC 設計",
-      "pressure_score": 0.43,
-      "pressure_delta_5d": -0.19
+      "pressure_score": 0.34,
+      "pressure_delta_5d": -0.63
     },
     {
       "code": "TW_MAT",
       "name": "傳產",
-      "pressure_score": 0.43,
-      "pressure_delta_5d": -0.44
+      "pressure_score": 0.39,
+      "pressure_delta_5d": -0.48
+    },
+    {
+      "code": "TW_IC",
+      "name": "IC 設計",
+      "pressure_score": 0.4,
+      "pressure_delta_5d": -0.22
     },
     {
       "code": "TW_HIGH",
@@ -56,26 +56,26 @@
     {
       "code": "KING_MTK",
       "name": "聯發科",
-      "pressure_score": 0.71,
-      "pressure_delta_5d": -0.17
-    },
-    {
-      "code": "TW_BIO",
-      "name": "生技",
-      "pressure_score": 0.86,
-      "pressure_delta_5d": -1.08
+      "pressure_score": 0.7,
+      "pressure_delta_5d": -0.19
     },
     {
       "code": "TW_FIN",
       "name": "金融",
-      "pressure_score": 0.92,
-      "pressure_delta_5d": -0.39
+      "pressure_score": 0.86,
+      "pressure_delta_5d": -0.45
+    },
+    {
+      "code": "TW_BIO",
+      "name": "生技",
+      "pressure_score": 0.87,
+      "pressure_delta_5d": -1.07
     },
     {
       "code": "TW_AI",
       "name": "AI 伺服器",
-      "pressure_score": 1.01,
-      "pressure_delta_5d": -0.59
+      "pressure_score": 0.95,
+      "pressure_delta_5d": -0.65
     }
   ]
 }
