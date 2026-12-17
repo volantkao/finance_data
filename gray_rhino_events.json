@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-12-16 10:58:55",
+        "generated_at": "2026-12-17 04:38:47",
         "data_source": "Yahoo Finance (SPY/^VIX/^TNX/JPY=X) + FRED (IRLTLT01JPM156N, STLFSI4)",
         "model": "LVII (aligned with monitor_advanced.py)",
         "event_rule": "start: stage enters S3/S4; end: first day stage falls below S3"
@@ -9,7 +9,7 @@
         {
             "event_id": "19990701",
             "start_date": "1999-07-01",
-            "peak_score": 0.7007890767054777,
+            "peak_score": 0.7006351783812669,
             "peak_date": "1999-07-02",
             "peak_level": "S3",
             "duration_trading_days": 2,
@@ -27,7 +27,7 @@
         {
             "event_id": "19991027",
             "start_date": "1999-10-27",
-            "peak_score": 0.3469622623509043,
+            "peak_score": 0.34709457543942457,
             "peak_date": "1999-10-27",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -45,7 +45,7 @@
         {
             "event_id": "19991116",
             "start_date": "1999-11-16",
-            "peak_score": 0.7860733902399281,
+            "peak_score": 0.7859688024601099,
             "peak_date": "1999-11-18",
             "peak_level": "S4",
             "duration_trading_days": 7,
@@ -63,7 +63,7 @@
         {
             "event_id": "20000107",
             "start_date": "2000-01-07",
-            "peak_score": 1.2297086627125413,
+            "peak_score": 1.2298279635584795,
             "peak_date": "2000-01-07",
             "peak_level": "S4",
             "duration_trading_days": 11,
@@ -81,7 +81,7 @@
         {
             "event_id": "20000309",
             "start_date": "2000-03-09",
-            "peak_score": 0.5597453704864065,
+            "peak_score": 0.5598709472873439,
             "peak_date": "2000-03-09",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -99,7 +99,7 @@
         {
             "event_id": "20000418",
             "start_date": "2000-04-18",
-            "peak_score": 1.3766146847867133,
+            "peak_score": 1.3765497275954388,
             "peak_date": "2000-07-03",
             "peak_level": "S4",
             "duration_trading_days": 87,
@@ -117,7 +117,7 @@
         {
             "event_id": "20000928",
             "start_date": "2000-09-28",
-            "peak_score": 0.13498206773185278,
+            "peak_score": 0.1351446255856401,
             "peak_date": "2000-09-28",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -135,7 +135,7 @@
         {
             "event_id": "20001019",
             "start_date": "2000-10-19",
-            "peak_score": 0.45923428086727147,
+            "peak_score": 0.45906191070863595,
             "peak_date": "2000-12-11",
             "peak_level": "S4",
             "duration_trading_days": 57,
@@ -153,7 +153,7 @@
         {
             "event_id": "20010319",
             "start_date": "2001-03-19",
-            "peak_score": 0.04160709373808061,
+            "peak_score": 0.0417042903711666,
             "peak_date": "2001-04-27",
             "peak_level": "S4",
             "duration_trading_days": 34,
@@ -171,7 +171,7 @@
         {
             "event_id": "20011010",
             "start_date": "2001-10-10",
-            "peak_score": -0.7259315707432694,
+            "peak_score": -0.725979453641298,
             "peak_date": "2001-10-10",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -189,7 +189,7 @@
         {
             "event_id": "20020705",
             "start_date": "2002-07-05",
-            "peak_score": -0.04538410429647649,
+            "peak_score": -0.04531808457008918,
             "peak_date": "2002-07-05",
             "peak_level": "S4",
             "duration_trading_days": 3,
@@ -207,7 +207,7 @@
         {
             "event_id": "20020729",
             "start_date": "2002-07-29",
-            "peak_score": -0.3213792098334561,
+            "peak_score": -0.32171374710832795,
             "peak_date": "2002-07-29",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -225,7 +225,7 @@
         {
             "event_id": "20030707",
             "start_date": "2003-07-07",
-            "peak_score": 0.3389713788175245,
+            "peak_score": 0.33926512548114696,
             "peak_date": "2003-07-07",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -243,7 +243,7 @@
         {
             "event_id": "20040607",
             "start_date": "2004-06-07",
-            "peak_score": 0.17534483360579647,
+            "peak_score": 0.1753694967955385,
             "peak_date": "2004-06-07",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -261,7 +261,7 @@
         {
             "event_id": "20050906",
             "start_date": "2005-09-06",
-            "peak_score": 0.1183738520753811,
+            "peak_score": 0.11840599883783832,
             "peak_date": "2005-09-09",
             "peak_level": "S4",
             "duration_trading_days": 4,
@@ -279,7 +279,7 @@
         {
             "event_id": "20051212",
             "start_date": "2005-12-12",
-            "peak_score": 0.5316252009916023,
+            "peak_score": 0.5315066240139894,
             "peak_date": "2005-12-16",
             "peak_level": "S4",
             "duration_trading_days": 15,
@@ -297,7 +297,7 @@
         {
             "event_id": "20060301",
             "start_date": "2006-03-01",
-            "peak_score": 0.4543612507148083,
+            "peak_score": 0.45449861182825274,
             "peak_date": "2006-03-14",
             "peak_level": "S4",
             "duration_trading_days": 10,
@@ -315,7 +315,7 @@
         {
             "event_id": "20060418",
             "start_date": "2006-04-18",
-            "peak_score": 0.8074769436570247,
+            "peak_score": 0.8075232684506485,
             "peak_date": "2006-05-05",
             "peak_level": "S4",
             "duration_trading_days": 68,
@@ -333,7 +333,7 @@
         {
             "event_id": "20060815",
             "start_date": "2006-08-15",
-            "peak_score": 0.3203498301108659,
+            "peak_score": 0.32019539554156834,
             "peak_date": "2006-08-15",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -351,7 +351,7 @@
         {
             "event_id": "20060906",
             "start_date": "2006-09-06",
-            "peak_score": 0.6720624054970701,
+            "peak_score": 0.6719863785382743,
             "peak_date": "2006-09-12",
             "peak_level": "S4",
             "duration_trading_days": 5,
@@ -369,7 +369,7 @@
         {
             "event_id": "20061012",
             "start_date": "2006-10-12",
-            "peak_score": 0.815823852539919,
+            "peak_score": 0.8159392802304074,
             "peak_date": "2006-10-12",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -387,7 +387,7 @@
         {
             "event_id": "20061129",
             "start_date": "2006-11-29",
-            "peak_score": 0.7218707359990572,
+            "peak_score": 0.7219195035518421,
             "peak_date": "2007-01-12",
             "peak_level": "S4",
             "duration_trading_days": 38,
@@ -405,7 +405,7 @@
         {
             "event_id": "20070213",
             "start_date": "2007-02-13",
-            "peak_score": 0.6332761475930574,
+            "peak_score": 0.6329714989382103,
             "peak_date": "2007-02-13",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -423,7 +423,7 @@
         {
             "event_id": "20070306",
             "start_date": "2007-03-06",
-            "peak_score": -0.36379609536508944,
+            "peak_score": -0.36442833747205555,
             "peak_date": "2007-03-06",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -441,7 +441,7 @@
         {
             "event_id": "20070416",
             "start_date": "2007-04-16",
-            "peak_score": 0.40487981547810087,
+            "peak_score": 0.405084671049917,
             "peak_date": "2007-04-16",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -459,7 +459,7 @@
         {
             "event_id": "20070712",
             "start_date": "2007-07-12",
-            "peak_score": 0.6910071600371309,
+            "peak_score": 0.6910603957590243,
             "peak_date": "2007-07-12",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -477,7 +477,7 @@
         {
             "event_id": "20070824",
             "start_date": "2007-08-24",
-            "peak_score": 1.2497323941361744,
+            "peak_score": 1.2500937280027495,
             "peak_date": "2007-08-24",
             "peak_level": "S4",
             "duration_trading_days": 4,
@@ -495,7 +495,7 @@
         {
             "event_id": "20070918",
             "start_date": "2007-09-18",
-            "peak_score": 0.7914597159944999,
+            "peak_score": 0.7914802598932894,
             "peak_date": "2007-09-18",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -513,7 +513,7 @@
         {
             "event_id": "20071009",
             "start_date": "2007-10-09",
-            "peak_score": 0.973535684190964,
+            "peak_score": 0.9735568520877802,
             "peak_date": "2007-10-09",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -531,7 +531,7 @@
         {
             "event_id": "20071113",
             "start_date": "2007-11-13",
-            "peak_score": 0.24895330109895925,
+            "peak_score": 0.24894139884675665,
             "peak_date": "2007-12-24",
             "peak_level": "S4",
             "duration_trading_days": 31,
@@ -549,7 +549,7 @@
         {
             "event_id": "20080324",
             "start_date": "2008-03-24",
-            "peak_score": -1.0515157612105128,
+            "peak_score": -1.0515128695925722,
             "peak_date": "2008-03-24",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -567,7 +567,7 @@
         {
             "event_id": "20080724",
             "start_date": "2008-07-24",
-            "peak_score": -0.35050643294808614,
+            "peak_score": -0.3505630545120786,
             "peak_date": "2008-08-22",
             "peak_level": "S4",
             "duration_trading_days": 27,
@@ -585,7 +585,7 @@
         {
             "event_id": "20080919",
             "start_date": "2008-09-19",
-            "peak_score": 1.0985721748631816,
+            "peak_score": 1.098543503275198,
             "peak_date": "2008-10-13",
             "peak_level": "S4",
             "duration_trading_days": 49,
@@ -603,7 +603,7 @@
         {
             "event_id": "20091109",
             "start_date": "2009-11-09",
-            "peak_score": 0.6394323472659035,
+            "peak_score": 0.6394510230340942,
             "peak_date": "2009-11-09",
             "peak_level": "S4",
             "duration_trading_days": 11,
@@ -621,7 +621,7 @@
         {
             "event_id": "20100216",
             "start_date": "2010-02-16",
-            "peak_score": 0.4431499754293674,
+            "peak_score": 0.4431668490814684,
             "peak_date": "2010-02-16",
             "peak_level": "S4",
             "duration_trading_days": 10,
@@ -639,7 +639,7 @@
         {
             "event_id": "20100913",
             "start_date": "2010-09-13",
-            "peak_score": 0.027089709618607544,
+            "peak_score": 0.02714537371498929,
             "peak_date": "2010-09-13",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -657,7 +657,7 @@
         {
             "event_id": "20101202",
             "start_date": "2010-12-02",
-            "peak_score": 0.28601222948251726,
+            "peak_score": 0.2859938453344416,
             "peak_date": "2010-12-02",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -675,7 +675,7 @@
         {
             "event_id": "20101221",
             "start_date": "2010-12-21",
-            "peak_score": 0.5027028530114145,
+            "peak_score": 0.5027503658586229,
             "peak_date": "2010-12-21",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -693,7 +693,7 @@
         {
             "event_id": "20110303",
             "start_date": "2011-03-03",
-            "peak_score": 0.6297877261945352,
+            "peak_score": 0.6297374229706821,
             "peak_date": "2011-03-03",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -711,7 +711,7 @@
         {
             "event_id": "20110321",
             "start_date": "2011-03-21",
-            "peak_score": 0.46929966973882253,
+            "peak_score": 0.4692436161025896,
             "peak_date": "2011-03-21",
             "peak_level": "S4",
             "duration_trading_days": 4,
@@ -729,7 +729,7 @@
         {
             "event_id": "20110614",
             "start_date": "2011-06-14",
-            "peak_score": 0.4544100216996854,
+            "peak_score": 0.4544515128501419,
             "peak_date": "2011-07-01",
             "peak_level": "S4",
             "duration_trading_days": 25,
@@ -747,7 +747,7 @@
         {
             "event_id": "20120313",
             "start_date": "2012-03-13",
-            "peak_score": 0.5063377816345886,
+            "peak_score": 0.5063985644175735,
             "peak_date": "2012-03-26",
             "peak_level": "S4",
             "duration_trading_days": 37,
@@ -765,7 +765,7 @@
         {
             "event_id": "20120816",
             "start_date": "2012-08-16",
-            "peak_score": 0.3184902432200712,
+            "peak_score": 0.31860223837279394,
             "peak_date": "2012-08-16",
             "peak_level": "S4",
             "duration_trading_days": 6,
@@ -783,7 +783,7 @@
         {
             "event_id": "20120913",
             "start_date": "2012-09-13",
-            "peak_score": 0.270145376854878,
+            "peak_score": 0.27008986916406225,
             "peak_date": "2012-09-13",
             "peak_level": "S4",
             "duration_trading_days": 16,
@@ -801,7 +801,7 @@
         {
             "event_id": "20130102",
             "start_date": "2013-01-02",
-            "peak_score": 0.6516559674169695,
+            "peak_score": 0.6515237346978104,
             "peak_date": "2013-01-02",
             "peak_level": "S4",
             "duration_trading_days": 14,
@@ -819,7 +819,7 @@
         {
             "event_id": "20130219",
             "start_date": "2013-02-19",
-            "peak_score": 0.4832651825152804,
+            "peak_score": 0.4831147605297943,
             "peak_date": "2013-03-26",
             "peak_level": "S4",
             "duration_trading_days": 63,
@@ -837,7 +837,7 @@
         {
             "event_id": "20130607",
             "start_date": "2013-06-07",
-            "peak_score": 1.0335210246441127,
+            "peak_score": 1.0335386025610207,
             "peak_date": "2013-07-11",
             "peak_level": "S4",
             "duration_trading_days": 52,
@@ -855,7 +855,7 @@
         {
             "event_id": "20130910",
             "start_date": "2013-09-10",
-            "peak_score": 0.8753435059790181,
+            "peak_score": 0.8754511791815006,
             "peak_date": "2013-11-08",
             "peak_level": "S4",
             "duration_trading_days": 221,
@@ -873,7 +873,7 @@
         {
             "event_id": "20140813",
             "start_date": "2014-08-13",
-            "peak_score": 0.7345683767598057,
+            "peak_score": 0.7343920465058411,
             "peak_date": "2015-03-02",
             "peak_level": "S4",
             "duration_trading_days": 138,
@@ -891,7 +891,7 @@
         {
             "event_id": "20150324",
             "start_date": "2015-03-24",
-            "peak_score": 0.9048542033938753,
+            "peak_score": 0.9052946639777508,
             "peak_date": "2015-05-14",
             "peak_level": "S4",
             "duration_trading_days": 45,
@@ -909,7 +909,7 @@
         {
             "event_id": "20150618",
             "start_date": "2015-06-18",
-            "peak_score": 0.8167578940005259,
+            "peak_score": 0.8166054607746641,
             "peak_date": "2015-06-22",
             "peak_level": "S4",
             "duration_trading_days": 3,
@@ -927,7 +927,7 @@
         {
             "event_id": "20150710",
             "start_date": "2015-07-10",
-            "peak_score": 1.1930038025296898,
+            "peak_score": 1.1929435161684672,
             "peak_date": "2015-08-10",
             "peak_level": "S4",
             "duration_trading_days": 81,
@@ -945,7 +945,7 @@
         {
             "event_id": "20151118",
             "start_date": "2015-11-18",
-            "peak_score": 0.9599218307219043,
+            "peak_score": 0.960040512401135,
             "peak_date": "2015-12-23",
             "peak_level": "S4",
             "duration_trading_days": 89,
@@ -963,7 +963,7 @@
         {
             "event_id": "20160524",
             "start_date": "2016-05-24",
-            "peak_score": 0.9178518608710979,
+            "peak_score": 0.9177760617408692,
             "peak_date": "2016-06-23",
             "peak_level": "S4",
             "duration_trading_days": 22,
@@ -981,7 +981,7 @@
         {
             "event_id": "20160916",
             "start_date": "2016-09-16",
-            "peak_score": 0.6807769291000072,
+            "peak_score": 0.6809482580233598,
             "peak_date": "2016-09-21",
             "peak_level": "S4",
             "duration_trading_days": 14,
@@ -999,7 +999,7 @@
         {
             "event_id": "20161115",
             "start_date": "2016-11-15",
-            "peak_score": 1.4169367377532867,
+            "peak_score": 1.4169980997986769,
             "peak_date": "2017-01-25",
             "peak_level": "S4",
             "duration_trading_days": 91,
@@ -1017,7 +1017,7 @@
         {
             "event_id": "20170420",
             "start_date": "2017-04-20",
-            "peak_score": 0.8466873514368553,
+            "peak_score": 0.8465788063696243,
             "peak_date": "2017-04-25",
             "peak_level": "S4",
             "duration_trading_days": 63,
@@ -1035,7 +1035,7 @@
         {
             "event_id": "20170814",
             "start_date": "2017-08-14",
-            "peak_score": 0.8622332040962397,
+            "peak_score": 0.862201362266181,
             "peak_date": "2017-08-22",
             "peak_level": "S4",
             "duration_trading_days": 7,
@@ -1053,7 +1053,7 @@
         {
             "event_id": "20170911",
             "start_date": "2017-09-11",
-            "peak_score": 0.7869300459350748,
+            "peak_score": 0.7867648012121196,
             "peak_date": "2017-09-11",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -1071,7 +1071,7 @@
         {
             "event_id": "20171208",
             "start_date": "2017-12-08",
-            "peak_score": 0.5138648277839086,
+            "peak_score": 0.5138117848016197,
             "peak_date": "2017-12-08",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -1089,7 +1089,7 @@
         {
             "event_id": "20180102",
             "start_date": "2018-01-02",
-            "peak_score": 1.0551726867474178,
+            "peak_score": 1.0549180493300245,
             "peak_date": "2018-06-06",
             "peak_level": "S4",
             "duration_trading_days": 108,
@@ -1107,7 +1107,7 @@
         {
             "event_id": "20180712",
             "start_date": "2018-07-12",
-            "peak_score": 0.9226591137295602,
+            "peak_score": 0.92273703501795,
             "peak_date": "2018-11-07",
             "peak_level": "S4",
             "duration_trading_days": 151,
@@ -1125,7 +1125,7 @@
         {
             "event_id": "20190329",
             "start_date": "2019-03-29",
-            "peak_score": 0.4619626853012567,
+            "peak_score": 0.46167267416213287,
             "peak_date": "2019-04-01",
             "peak_level": "S4",
             "duration_trading_days": 2,
@@ -1143,7 +1143,7 @@
         {
             "event_id": "20190809",
             "start_date": "2019-08-09",
-            "peak_score": 0.3167466595223606,
+            "peak_score": 0.31628111554393645,
             "peak_date": "2019-08-13",
             "peak_level": "S4",
             "duration_trading_days": 4,
@@ -1161,7 +1161,7 @@
         {
             "event_id": "20191101",
             "start_date": "2019-11-01",
-            "peak_score": 0.28260951235203424,
+            "peak_score": 0.28265511984657943,
             "peak_date": "2019-11-01",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -1179,7 +1179,7 @@
         {
             "event_id": "20200310",
             "start_date": "2020-03-10",
-            "peak_score": 0.7125576676856171,
+            "peak_score": 0.7131385747009797,
             "peak_date": "2020-03-24",
             "peak_level": "S4",
             "duration_trading_days": 25,
@@ -1197,7 +1197,7 @@
         {
             "event_id": "20210604",
             "start_date": "2021-06-04",
-            "peak_score": 0.12684861122596683,
+            "peak_score": 0.12686436807427384,
             "peak_date": "2021-06-04",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -1215,7 +1215,7 @@
         {
             "event_id": "20220203",
             "start_date": "2022-02-03",
-            "peak_score": 0.1354977794016139,
+            "peak_score": 0.13556695284698547,
             "peak_date": "2022-02-09",
             "peak_level": "S4",
             "duration_trading_days": 16,
@@ -1233,7 +1233,7 @@
         {
             "event_id": "20220315",
             "start_date": "2022-03-15",
-            "peak_score": 0.5664599096267043,
+            "peak_score": 0.5663714605319872,
             "peak_date": "2022-06-24",
             "peak_level": "S4",
             "duration_trading_days": 110,
@@ -1251,7 +1251,7 @@
         {
             "event_id": "20220907",
             "start_date": "2022-09-07",
-            "peak_score": 0.8428548932794913,
+            "peak_score": 0.8428691723538155,
             "peak_date": "2022-11-10",
             "peak_level": "S4",
             "duration_trading_days": 123,
@@ -1269,7 +1269,7 @@
         {
             "event_id": "20230321",
             "start_date": "2023-03-21",
-            "peak_score": 1.0224321506891603,
+            "peak_score": 1.0222648549634972,
             "peak_date": "2023-06-02",
             "peak_level": "S4",
             "duration_trading_days": 145,
@@ -1287,7 +1287,7 @@
         {
             "event_id": "20231101",
             "start_date": "2023-11-01",
-            "peak_score": 1.0661356108424052,
+            "peak_score": 1.0662627558603135,
             "peak_date": "2024-02-22",
             "peak_level": "S4",
             "duration_trading_days": 96,
@@ -1305,7 +1305,7 @@
         {
             "event_id": "20240412",
             "start_date": "2024-04-12",
-            "peak_score": 0.8021004203616551,
+            "peak_score": 0.802257949552156,
             "peak_date": "2024-04-23",
             "peak_level": "S4",
             "duration_trading_days": 31,
@@ -1323,7 +1323,7 @@
         {
             "event_id": "20240612",
             "start_date": "2024-06-12",
-            "peak_score": 0.5300793649200842,
+            "peak_score": 0.529692459702817,
             "peak_date": "2024-06-12",
             "peak_level": "S3",
             "duration_trading_days": 1,
@@ -1341,7 +1341,7 @@
         {
             "event_id": "20240808",
             "start_date": "2024-08-08",
-            "peak_score": 1.1238867598474251,
+            "peak_score": 1.1236028457921372,
             "peak_date": "2024-08-15",
             "peak_level": "S4",
             "duration_trading_days": 6,
@@ -1359,7 +1359,7 @@
         {
             "event_id": "20240912",
             "start_date": "2024-09-12",
-            "peak_score": 0.7190066069969083,
+            "peak_score": 0.7187452101916565,
             "peak_date": "2024-09-19",
             "peak_level": "S4",
             "duration_trading_days": 13,
@@ -1377,7 +1377,7 @@
         {
             "event_id": "20241023",
             "start_date": "2024-10-23",
-            "peak_score": 1.101974005847898,
+            "peak_score": 1.1020430719852774,
             "peak_date": "2024-11-06",
             "peak_level": "S4",
             "duration_trading_days": 65,
@@ -1395,7 +1395,7 @@
         {
             "event_id": "20250409",
             "start_date": "2025-04-09",
-            "peak_score": 0.46325700993309,
+            "peak_score": 0.46287274220777813,
             "peak_date": "2025-04-09",
             "peak_level": "S4",
             "duration_trading_days": 10,
@@ -1413,7 +1413,7 @@
         {
             "event_id": "20250822",
             "start_date": "2025-08-22",
-            "peak_score": -0.18209542435383175,
+            "peak_score": -0.1820679797781476,
             "peak_date": "2025-08-22",
             "peak_level": "S4",
             "duration_trading_days": 1,
@@ -1431,7 +1431,7 @@
         {
             "event_id": "20261005",
             "start_date": "2026-10-05",
-            "peak_score": 0.41275297923437704,
+            "peak_score": 0.4133210683214763,
             "peak_date": "2026-10-06",
             "peak_level": "S3",
             "duration_trading_days": 2,
@@ -1441,27 +1441,23 @@
             "risk_realized_period": {
                 "look_ahead_days": 90,
                 "window_complete": false,
-                "max_drawdown_pct": -11.25,
-                "final_return_pct": -10.27,
+                "max_drawdown_pct": -11.41,
+                "final_return_pct": -10.43,
                 "is_falling_knife": true
             }
         },
         {
             "event_id": "20261123",
             "start_date": "2026-11-23",
-            "peak_score": 0.3213343576585479,
+            "peak_score": 0.3215005182769187,
             "peak_date": "2026-11-23",
             "peak_level": "S4",
-            "duration_trading_days": 11,
-            "s4_days": 3,
-            "end_date": "2026-12-09",
-            "end_stage": "S0",
+            "duration_trading_days": 17,
+            "s4_days": 5,
+            "end_date": null,
+            "status": "ONGOING",
             "risk_realized_period": {
-                "look_ahead_days": 90,
-                "window_complete": false,
-                "max_drawdown_pct": -3.77,
-                "final_return_pct": -3.77,
-                "is_falling_knife": false
+                "status": "Ongoing"
             }
         }
     ]
