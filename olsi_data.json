@@ -1,26 +1,20 @@
 {
     "meta": {
-        "update_time": "2026-12-18 00:50:45",
+        "update_time": "2026-12-19 00:45:28",
         "data_count": 1003
     },
     "latest": {
-        "date": "2026-12-17",
-        "olsi": 0.18,
+        "date": "2026-12-18",
+        "olsi": 0.38,
         "state_code": 0,
         "duration": 0,
         "components": {
-            "friction_z": 0.83,
-            "srf_z": 0.51,
-            "flow_z": 0.7
+            "friction_z": 0.6,
+            "srf_z": 1.33,
+            "flow_z": 1.09
         }
     },
     "history": [
-        {
-            "date": "2026-08-12",
-            "price": 770.58,
-            "olsi": -0.3,
-            "state": 0
-        },
         {
             "date": "2026-08-13",
             "price": 775.95,
@@ -552,7 +546,13 @@
         {
             "date": "2026-12-17",
             "price": 719.14,
-            "olsi": 0.18,
+            "olsi": 0.16,
+            "state": 0
+        },
+        {
+            "date": "2026-12-18",
+            "price": 727.39,
+            "olsi": 0.38,
             "state": 0
         }
     ]
