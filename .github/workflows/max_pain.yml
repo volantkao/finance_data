@@ -24,4 +24,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/max_pain_history.csv output/max_pain_chart.html 2>/dev/null || git add data/max_pain_history.csv
-          git diff --cached --quiet || (git commit -m "max pain update [skip ci]" && git push)
+          git diff --cached --quiet || (git commit -m "max pain update" && git push)
