@@ -3,7 +3,7 @@ name: max-pain-monitor
 on:
   schedule:
     # 週一到週五 22:00 UTC（美股收盤後；夏令/冬令都已收盤）
-    - cron: "0 22 * * 1-5"
+    - cron: "06 22 * * 1-5"
   workflow_dispatch:
 
 permissions:
