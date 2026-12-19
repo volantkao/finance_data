@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19 00:46:19",
+    "last_updated": "2026-12-19 23:56:53",
     "market_data": {
         "jp_10y": 2.684,
         "us_3m": 4.29,
@@ -16,26 +16,26 @@
         "srf_date": "2026-12-18"
     },
     "z_score": {
-        "value": -1.4,
-        "mean": 1.5928,
-        "std": 0.1863,
+        "value": -1.33,
+        "mean": 1.5944,
+        "std": 0.1838,
         "status": "Normal",
         "details": {
-            "w5000": 71919.0,
+            "w5000": 72936.0,
             "m2": 23532.8,
-            "ratio": 1.3317
+            "ratio": 1.3505
         },
         "history_debug": [
-            "S:71919 | M2:23533",
-            "R:1.3317 (Mean:1.59)"
+            "S:72936 | M2:23533",
+            "R:1.3505 (Mean:1.59)"
         ]
     },
     "client_side_params": {
         "market_vuln": {
             "m2_supply": 23532.8,
             "jgb_10y": 2.684,
-            "hist_mean": 1.5928362695686706,
-            "hist_std": 0.18633042074908218
+            "hist_mean": 1.5943753063398125,
+            "hist_std": 0.18381049005735528
         },
         "vol_stress": {
             "hv_mean": 6.5829,
@@ -650,7 +650,7 @@
             "pvd": -3.21,
             "vpd": 2.58,
             "csd": 0.88,
-            "lf": -0.08,
+            "lf": -0.1,
             "ttd_slope": 0.1243
         },
         "stlfsi_z_params": {
