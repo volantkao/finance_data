@@ -6,7 +6,7 @@ max_pain_monitor.py
 
 輸出：
   data/max_pain_history.csv   每天 x 每個到期日一列（以 date+expiry+type 去重 upsert）
-  output/max_pain_chart.html  最近到期日 Max Pain vs 現價（鐵灰色背景；資料 >= 2 天才畫）
+  output/max_pain_chart.html  只有設 MAKE_CHART=1（本機）才產生；GitHub Actions 不產圖、不提交
 
 失敗時一律 exit 1，讓 Actions 顯示紅燈，避免靜默停止抓資料。
 錯誤訊息只印簡短原因，不印完整頁面內容。
@@ -155,7 +155,8 @@ def main():
         print(f"[max_pain_monitor] 失敗：{e}")
         sys.exit(1)
     df = upsert(df_new, today)
-    make_chart(df)
+    if os.environ.get("MAKE_CHART") == "1":  # 預設不產圖；只在本機手動看圖時才開
+        make_chart(df)
     n = df_new.sort_values("dte").iloc[0]
     print(f"[max_pain_monitor] {today} 現價 {n['price']:.2f}｜最近到期 {n['expiry']}"
           f"({n['type']}) Max Pain {n['max_pain']:.0f}（{n['diff_pct']:+.2f}%）｜"
