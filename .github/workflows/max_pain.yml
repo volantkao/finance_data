@@ -17,11 +17,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4 pandas plotly
+      - run: pip install requests beautifulsoup4 pandas
       - run: python max_pain_monitor.py
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/max_pain_history.csv output/max_pain_chart.html 2>/dev/null || git add data/max_pain_history.csv
+          git add data/max_pain_history.csv
           git diff --cached --quiet || (git commit -m "max pain update" && git push)
