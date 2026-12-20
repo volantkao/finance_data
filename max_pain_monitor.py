@@ -14,7 +14,7 @@ max_pain_monitor.py
 import os
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
 import pandas as pd
@@ -29,7 +29,7 @@ HEADERS = {
                    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),
     "Accept-Language": "en-US,en;q=0.9",
 }
-COLS = ["date", "expiry", "type", "dte", "max_pain", "price", "diff_pts", "diff_pct"]
+COLS = ["date", "snapshot_utc", "expiry", "type", "dte", "max_pain", "price", "diff_pts", "diff_pct"]
 
 ROW_RE = re.compile(r"([A-Z][a-z]{2} \d{1,2}, \d{4})\s+(\d+)\s*DTE\s+(weekly|monthly)", re.I)
 PRICE_RE = re.compile(r"current price of \$?([\d,]+\.?\d*)")
@@ -60,8 +60,10 @@ def parse(html):
     if not m:
         raise RuntimeError("找不到現價（頁面結構可能改版）")
     price = num(m.group(1))
+    if not (1000 < price < 20000):
+        raise RuntimeError(f"SPX 現價異常：{price}")
 
-    rows = []
+    rows, candidates, inconsistent = [], 0, 0
     for tr in soup.find_all("tr"):
         tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
         if len(tds) < 3:
@@ -69,12 +71,17 @@ def parse(html):
         mm = ROW_RE.search(tds[0])
         if not mm:
             continue
+        candidates += 1
         try:
             expiry = datetime.strptime(mm.group(1), "%b %d, %Y").strftime("%Y-%m-%d")
             max_pain = num(tds[1])
-            d = re.match(r"([+-]?[\d,\.]+)\s*\(([+-]?[\d\.]+)%\)", tds[2].replace("−", "-"))
+            d = re.match(r"([+-]?[\d,\.]+)\s*\(([+-]?[\d\.]+)%\)", tds[2].replace("\u2212", "-"))
             diff_pts, diff_pct = (num(d.group(1)), num(d.group(2))) if d else (max_pain - price, None)
         except (ValueError, AttributeError):
+            continue
+        # 交叉驗證：網站給的價差應約等於 max_pain - price
+        if abs(diff_pts - (max_pain - price)) > 1.0:
+            inconsistent += 1
             continue
         rows.append({
             "expiry": expiry,
@@ -85,14 +92,26 @@ def parse(html):
             "diff_pts": diff_pts,
             "diff_pct": diff_pct if diff_pct is not None else round((max_pain / price - 1) * 100, 2),
         })
-    if len(rows) < 10:
-        raise RuntimeError(f"只解析到 {len(rows)} 列，頁面結構可能改版")
-    return pd.DataFrame(rows)
+
+    df = pd.DataFrame(rows)
+    if len(df):
+        dup = int(df.duplicated(subset=["expiry", "type"]).sum())
+        if dup:
+            print(f"[max_pain_monitor] 警告：本次快照有 {dup} 列 expiry+type 重複，已保留最後一筆")
+            df = df.drop_duplicates(subset=["expiry", "type"], keep="last")
+    ok = len(df)
+    print(f"[max_pain_monitor] 候選列 {candidates}｜成功 {ok}｜價差不一致 {inconsistent}")
+    if ok < 10:
+        raise RuntimeError(f"只解析到 {ok} 列，頁面結構可能改版")
+    if candidates and (candidates - ok) / candidates > 0.10:
+        raise RuntimeError(f"解析失敗比例過高：候選 {candidates}、成功 {ok}、價差不一致 {inconsistent}")
+    return df
 
 
 def upsert(df_new, today):
     df_new = df_new.copy()
     df_new.insert(0, "date", today)
+    df_new.insert(1, "snapshot_utc", datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     os.makedirs("data", exist_ok=True)
     if os.path.exists(CSV_PATH):
         old = pd.read_csv(CSV_PATH, dtype={"date": str, "expiry": str, "type": str})
