@@ -1,559 +1,559 @@
 {
     "meta": {
-        "update_time": "2026-12-19 00:45:28",
-        "data_count": 1003
+        "update_time": "2026-12-22 02:46:40",
+        "data_count": 1001
     },
     "latest": {
-        "date": "2026-12-18",
-        "olsi": 0.38,
-        "state_code": 0,
+        "date": "2026-12-21",
+        "olsi": 0.6,
+        "state_code": 1,
         "duration": 0,
         "components": {
-            "friction_z": 0.6,
-            "srf_z": 1.33,
-            "flow_z": 1.09
+            "friction_z": 0.83,
+            "srf_z": 0.59,
+            "flow_z": 1.53
         }
     },
     "history": [
         {
-            "date": "2026-08-13",
-            "price": 775.95,
-            "olsi": -0.28,
-            "state": 0
-        },
-        {
             "date": "2026-08-14",
-            "price": 774.42,
+            "price": 771.9,
             "olsi": -0.31,
             "state": 0
         },
         {
             "date": "2026-08-17",
-            "price": 770.76,
+            "price": 768.25,
             "olsi": -0.19,
             "state": 0
         },
         {
             "date": "2026-08-18",
-            "price": 765.55,
+            "price": 763.06,
             "olsi": -0.21,
             "state": 0
         },
         {
             "date": "2026-08-19",
-            "price": 767.15,
+            "price": 764.66,
             "olsi": -0.12,
             "state": 0
         },
         {
             "date": "2026-08-20",
-            "price": 760.71,
+            "price": 758.24,
             "olsi": -0.23,
             "state": 0
         },
         {
             "date": "2026-08-21",
-            "price": 763.82,
+            "price": 761.34,
             "olsi": -0.19,
             "state": 0
         },
         {
             "date": "2026-08-24",
-            "price": 761.58,
+            "price": 759.1,
             "olsi": -0.32,
             "state": 0
         },
         {
             "date": "2026-08-25",
-            "price": 764.01,
+            "price": 761.53,
             "olsi": -0.29,
             "state": 0
         },
         {
             "date": "2026-08-26",
-            "price": 764.18,
+            "price": 761.7,
             "olsi": -0.26,
             "state": 0
         },
         {
             "date": "2026-08-27",
-            "price": 769.19,
+            "price": 766.69,
             "olsi": -0.09,
             "state": 0
         },
         {
             "date": "2026-08-28",
-            "price": 767.44,
+            "price": 764.95,
             "olsi": 0.02,
             "state": 0
         },
         {
             "date": "2026-08-31",
-            "price": 765.15,
+            "price": 762.66,
             "olsi": 0.18,
             "state": 0
         },
         {
             "date": "2026-09-01",
-            "price": 759.89,
+            "price": 757.42,
             "olsi": 0.19,
             "state": 0
         },
         {
             "date": "2026-09-02",
-            "price": 763.26,
+            "price": 760.78,
             "olsi": 0.1,
             "state": 0
         },
         {
             "date": "2026-09-03",
-            "price": 771.25,
+            "price": 768.75,
             "olsi": 0.11,
             "state": 0
         },
         {
             "date": "2026-09-04",
-            "price": 768.28,
+            "price": 765.79,
             "olsi": 0.01,
             "state": 0
         },
         {
             "date": "2026-09-08",
-            "price": 764.06,
+            "price": 761.58,
             "olsi": -0.04,
             "state": 0
         },
         {
             "date": "2026-09-09",
-            "price": 760.51,
+            "price": 758.04,
             "olsi": -0.08,
             "state": 0
         },
         {
             "date": "2026-09-10",
-            "price": 755.95,
+            "price": 753.5,
             "olsi": -0.03,
             "state": 0
         },
         {
             "date": "2026-09-11",
-            "price": 762.4,
+            "price": 759.92,
             "olsi": -0.23,
             "state": 0
         },
         {
             "date": "2026-09-14",
-            "price": 759.0,
+            "price": 756.53,
             "olsi": -0.29,
             "state": 0
         },
         {
             "date": "2026-09-15",
-            "price": 755.51,
+            "price": 753.06,
             "olsi": -0.28,
             "state": 0
         },
         {
             "date": "2026-09-16",
-            "price": 752.18,
+            "price": 749.74,
             "olsi": -0.3,
             "state": 0
         },
         {
             "date": "2026-09-17",
-            "price": 760.71,
+            "price": 758.24,
             "olsi": -0.32,
             "state": 0
         },
         {
             "date": "2026-09-18",
-            "price": 761.69,
+            "price": 759.21,
             "olsi": -0.24,
             "state": 0
         },
         {
             "date": "2026-09-21",
-            "price": 773.5,
+            "price": 770.99,
             "olsi": -0.15,
             "state": 0
         },
         {
             "date": "2026-09-22",
-            "price": 773.38,
+            "price": 770.87,
             "olsi": -0.18,
             "state": 0
         },
         {
             "date": "2026-09-23",
-            "price": 767.81,
+            "price": 765.31,
             "olsi": -0.19,
             "state": 0
         },
         {
             "date": "2026-09-24",
-            "price": 767.18,
+            "price": 764.69,
             "olsi": -0.14,
             "state": 0
         },
         {
             "date": "2026-09-25",
-            "price": 771.35,
+            "price": 768.84,
             "olsi": -0.15,
             "state": 0
         },
         {
             "date": "2026-09-28",
-            "price": 765.61,
+            "price": 763.12,
             "olsi": -0.09,
             "state": 0
         },
         {
             "date": "2026-09-29",
-            "price": 764.2,
+            "price": 761.72,
             "olsi": -0.1,
             "state": 0
         },
         {
             "date": "2026-09-30",
-            "price": 762.63,
+            "price": 760.15,
             "olsi": -0.02,
             "state": 0
         },
         {
             "date": "2026-10-01",
-            "price": 763.99,
+            "price": 761.51,
             "olsi": -0.15,
             "state": 0
         },
         {
             "date": "2026-10-02",
-            "price": 769.64,
+            "price": 767.14,
             "olsi": -0.19,
             "state": 0
         },
         {
             "date": "2026-10-05",
-            "price": 774.83,
+            "price": 772.31,
             "olsi": -0.18,
             "state": 0
         },
         {
             "date": "2026-10-06",
-            "price": 779.09,
+            "price": 776.56,
             "olsi": -0.23,
             "state": 0
         },
         {
             "date": "2026-10-07",
-            "price": 777.22,
+            "price": 774.69,
             "olsi": -0.29,
             "state": 0
         },
         {
             "date": "2026-10-08",
-            "price": 773.93,
+            "price": 771.41,
             "olsi": -0.17,
             "state": 0
         },
         {
             "date": "2026-10-09",
-            "price": 778.57,
+            "price": 776.04,
             "olsi": -0.08,
             "state": 0
         },
         {
             "date": "2026-10-12",
-            "price": 778.1,
+            "price": 775.57,
             "olsi": -0.23,
             "state": 0
         },
         {
             "date": "2026-10-13",
-            "price": 778.01,
+            "price": 775.48,
             "olsi": -0.26,
             "state": 0
         },
         {
             "date": "2026-10-14",
-            "price": 769.6,
+            "price": 767.1,
             "olsi": -0.29,
             "state": 0
         },
         {
             "date": "2026-10-15",
-            "price": 771.79,
+            "price": 769.28,
             "olsi": -0.24,
             "state": 0
         },
         {
             "date": "2026-10-16",
-            "price": 763.25,
+            "price": 760.77,
             "olsi": -0.35,
             "state": 0
         },
         {
             "date": "2026-10-19",
-            "price": 766.48,
+            "price": 763.99,
             "olsi": -0.25,
             "state": 0
         },
         {
             "date": "2026-10-20",
-            "price": 769.05,
+            "price": 766.55,
             "olsi": -0.14,
             "state": 0
         },
         {
             "date": "2026-10-21",
-            "price": 773.09,
+            "price": 770.58,
             "olsi": -0.23,
             "state": 0
         },
         {
             "date": "2026-10-22",
-            "price": 763.96,
+            "price": 761.48,
             "olsi": -0.25,
             "state": 0
         },
         {
             "date": "2026-10-23",
-            "price": 759.97,
+            "price": 757.5,
             "olsi": -0.17,
             "state": 0
         },
         {
             "date": "2026-10-26",
-            "price": 765.37,
+            "price": 762.88,
             "olsi": -0.06,
             "state": 0
         },
         {
             "date": "2026-10-27",
-            "price": 769.66,
+            "price": 767.16,
             "olsi": 0.06,
             "state": 0
         },
         {
             "date": "2026-10-28",
-            "price": 772.31,
+            "price": 769.8,
             "olsi": 0.27,
             "state": 0
         },
         {
             "date": "2026-10-29",
-            "price": 769.36,
+            "price": 766.86,
             "olsi": 0.39,
             "state": 0
         },
         {
             "date": "2026-10-30",
-            "price": 755.72,
+            "price": 753.26,
             "olsi": 0.44,
             "state": 0
         },
         {
             "date": "2026-11-02",
-            "price": 752.1,
+            "price": 749.66,
             "olsi": 0.45,
             "state": 0
         },
         {
             "date": "2026-11-03",
-            "price": 754.35,
+            "price": 751.9,
             "olsi": 0.49,
             "state": 0
         },
         {
             "date": "2026-11-04",
-            "price": 766.81,
+            "price": 764.32,
             "olsi": 0.39,
             "state": 0
         },
         {
             "date": "2026-11-05",
-            "price": 733.0,
+            "price": 730.62,
             "olsi": 0.14,
             "state": 0
         },
         {
             "date": "2026-11-06",
-            "price": 735.29,
+            "price": 732.9,
             "olsi": -0.02,
             "state": 0
         },
         {
             "date": "2026-11-09",
-            "price": 752.69,
+            "price": 750.24,
             "olsi": -0.16,
             "state": 0
         },
         {
             "date": "2026-11-10",
-            "price": 749.92,
+            "price": 747.48,
             "olsi": -0.34,
             "state": 0
         },
         {
             "date": "2026-11-11",
-            "price": 759.81,
+            "price": 757.34,
             "olsi": -0.49,
             "state": 0
         },
         {
             "date": "2026-11-12",
-            "price": 757.12,
+            "price": 754.66,
             "olsi": -0.31,
             "state": 0
         },
         {
             "date": "2026-11-13",
-            "price": 754.37,
+            "price": 751.92,
             "olsi": -0.2,
             "state": 0
         },
         {
             "date": "2026-11-16",
-            "price": 739.95,
+            "price": 737.55,
             "olsi": -0.07,
             "state": 0
         },
         {
             "date": "2026-11-17",
-            "price": 732.44,
+            "price": 730.06,
             "olsi": 0.04,
             "state": 0
         },
         {
             "date": "2026-11-18",
-            "price": 730.2,
+            "price": 727.83,
             "olsi": 0.08,
             "state": 0
         },
         {
             "date": "2026-11-19",
-            "price": 715.87,
+            "price": 713.54,
             "olsi": 0.03,
             "state": 0
         },
         {
             "date": "2026-11-20",
-            "price": 689.81,
+            "price": 687.57,
             "olsi": 0.02,
             "state": 0
         },
         {
             "date": "2026-11-23",
-            "price": 722.29,
+            "price": 719.94,
             "olsi": -0.14,
             "state": 0
         },
         {
             "date": "2026-11-24",
-            "price": 718.78,
+            "price": 716.44,
             "olsi": -0.15,
             "state": 0
         },
         {
             "date": "2026-11-25",
-            "price": 716.7,
+            "price": 714.37,
             "olsi": -0.06,
             "state": 0
         },
         {
             "date": "2026-11-27",
-            "price": 728.32,
+            "price": 725.95,
             "olsi": 0.2,
             "state": 0
         },
         {
             "date": "2026-11-30",
-            "price": 732.92,
+            "price": 730.54,
             "olsi": 0.72,
             "state": 1
         },
         {
             "date": "2026-12-01",
-            "price": 739.05,
+            "price": 736.65,
             "olsi": 1.19,
             "state": 1
         },
         {
             "date": "2026-12-02",
-            "price": 738.86,
+            "price": 736.46,
             "olsi": 1.43,
             "state": 1
         },
         {
             "date": "2026-12-03",
-            "price": 739.18,
+            "price": 736.78,
             "olsi": 1.62,
             "state": 2
         },
         {
             "date": "2026-12-04",
-            "price": 728.08,
+            "price": 725.71,
             "olsi": 1.42,
             "state": 2
         },
         {
             "date": "2026-12-07",
-            "price": 721.14,
+            "price": 718.8,
             "olsi": 1.03,
             "state": 2
         },
         {
             "date": "2026-12-08",
-            "price": 724.36,
+            "price": 722.01,
             "olsi": 0.72,
             "state": 0
         },
         {
             "date": "2026-12-09",
-            "price": 724.75,
+            "price": 722.39,
             "olsi": 0.46,
             "state": 0
         },
         {
             "date": "2026-12-10",
-            "price": 703.5,
+            "price": 701.21,
             "olsi": 0.28,
             "state": 0
         },
         {
             "date": "2026-12-11",
-            "price": 705.29,
+            "price": 703.0,
             "olsi": 0.18,
             "state": 0
         },
         {
             "date": "2026-12-14",
-            "price": 697.43,
+            "price": 695.16,
             "olsi": 0.1,
             "state": 0
         },
         {
             "date": "2026-12-15",
-            "price": 688.57,
+            "price": 686.33,
             "olsi": 0.03,
             "state": 0
         },
         {
             "date": "2026-12-16",
-            "price": 696.15,
+            "price": 693.89,
             "olsi": 0.04,
             "state": 0
         },
         {
             "date": "2026-12-17",
-            "price": 719.14,
+            "price": 716.8,
             "olsi": 0.16,
             "state": 0
         },
         {
             "date": "2026-12-18",
             "price": 727.39,
-            "olsi": 0.38,
+            "olsi": 0.41,
             "state": 0
+        },
+        {
+            "date": "2026-12-21",
+            "price": 731.48,
+            "olsi": 0.6,
+            "state": 1
         }
     ]
 }
