@@ -1,28 +1,28 @@
 {
     "meta": {
-        "generated_at": "2026-12-23 23:37:20",
+        "generated_at": "2026-12-24 14:32:55",
         "start_date": "2024-01-02",
         "end_date": "2026-12-23"
     },
     "stats": {
-        "total_trading_days": 747,
+        "total_trading_days": 748,
         "panic_signal_days": 152,
-        "panic_frequency": 0.2035,
+        "panic_frequency": 0.2032,
         "last_panic_signal": "2026-12-15"
     },
     "recent_data": {
         "dates": [
-            "2026-12-16",
             "2026-12-17",
             "2026-12-18",
             "2026-12-21",
+            "2026-12-22",
             "2026-12-23"
         ],
         "ratios": [
-            0.978,
             0.956,
             0.822,
             0.872,
+            0.865,
             0.813
         ],
         "signals": [
