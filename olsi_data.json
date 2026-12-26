@@ -1,17 +1,17 @@
 {
     "meta": {
-        "update_time": "2026-12-25 01:29:42",
+        "update_time": "2026-12-26 01:26:41",
         "data_count": 1003
     },
     "latest": {
         "date": "2026-12-24",
-        "olsi": 0.78,
+        "olsi": 0.81,
         "state_code": 1,
         "duration": 0,
         "components": {
             "friction_z": 1.07,
             "srf_z": -1.13,
-            "flow_z": 0.0
+            "flow_z": 0.8
         }
     },
     "history": [
@@ -551,8 +551,8 @@
         },
         {
             "date": "2026-12-24",
-            "price": NaN,
-            "olsi": 0.78,
+            "price": 740.23,
+            "olsi": 0.81,
             "state": 1
         }
     ]
