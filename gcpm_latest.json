@@ -1,27 +1,27 @@
 {
-  "update_time": "2026-12-25 01:02",
+  "update_time": "2026-12-26 00:52",
   "data_date": "2026-12-25",
-  "gcp_score": 0.08,
+  "gcp_score": 0.11,
   "pci_score": 1.57,
-  "pci_z_score": -0.5,
-  "spy_price": 732.7,
+  "pci_z_score": -0.51,
+  "spy_price": 735.02,
   "details": [
     {
       "code": "P_CRYPTO",
       "name": "加密貨幣",
-      "value": 1.53,
+      "value": 1.52,
       "status": "tight"
     },
     {
       "code": "P_JPY",
       "name": "日圓套息",
-      "value": -1.48,
+      "value": -1.47,
       "status": "loose"
     },
     {
       "code": "P_METAL",
       "name": "貴金屬/黃金",
-      "value": 0.77,
+      "value": 0.78,
       "status": "neutral"
     },
     {
@@ -33,37 +33,37 @@
     {
       "code": "P_TWD",
       "name": "台幣/地緣",
-      "value": 0.65,
+      "value": 0.67,
       "status": "neutral"
     },
     {
       "code": "P_KRW",
       "name": "韓元/風險",
-      "value": -0.2,
-      "status": "neutral"
-    },
-    {
-      "code": "P_CNH",
-      "name": "中國/人民幣",
-      "value": -0.2,
+      "value": -0.17,
       "status": "neutral"
     },
     {
       "code": "P_AUD",
       "name": "澳幣/原物料",
-      "value": -0.18,
+      "value": -0.15,
+      "status": "neutral"
+    },
+    {
+      "code": "P_CNH",
+      "name": "中國/人民幣",
+      "value": 0.04,
       "status": "neutral"
     },
     {
       "code": "P_EUR",
       "name": "歐元區",
-      "value": 0.05,
+      "value": 0.02,
       "status": "neutral"
     },
     {
       "code": "P_EM",
       "name": "新興市場",
-      "value": -0.01,
+      "value": -0.02,
       "status": "neutral"
     }
   ]
