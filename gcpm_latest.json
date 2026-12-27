@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-26 00:52",
+  "update_time": "2026-12-27 00:20",
   "data_date": "2026-12-25",
-  "gcp_score": 0.11,
+  "gcp_score": 0.08,
   "pci_score": 1.57,
   "pci_z_score": -0.51,
   "spy_price": 735.02,
@@ -33,12 +33,18 @@
     {
       "code": "P_TWD",
       "name": "台幣/地緣",
-      "value": 0.67,
+      "value": 0.65,
       "status": "neutral"
     },
     {
       "code": "P_KRW",
       "name": "韓元/風險",
+      "value": -0.2,
+      "status": "neutral"
+    },
+    {
+      "code": "P_CNH",
+      "name": "中國/人民幣",
       "value": -0.17,
       "status": "neutral"
     },
@@ -46,12 +52,6 @@
       "code": "P_AUD",
       "name": "澳幣/原物料",
       "value": -0.15,
-      "status": "neutral"
-    },
-    {
-      "code": "P_CNH",
-      "name": "中國/人民幣",
-      "value": 0.04,
       "status": "neutral"
     },
     {
