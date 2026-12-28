@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-25 15:10",
+    "update_time": "2026-12-28 18:09",
     "signals": {
         "0050.TW": {
             "market_status": "全數看空",
@@ -8,40 +8,40 @@
             "top5_strategies": [
                 {
                     "strategy_name": "kd 8133與前日差5",
-                    "cumulative_return_3y": "158.37%",
-                    "sharpe_ratio": "2.01",
+                    "cumulative_return_3y": "155.25%",
+                    "sharpe_ratio": "1.99",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 95.29"
+                    "trigger_price_note": "BUY if Close > 96.19"
                 },
                 {
                     "strategy_name": "c cr ma60 1_",
-                    "cumulative_return_3y": "224.56%",
-                    "sharpe_ratio": "2.00",
+                    "cumulative_return_3y": "220.65%",
+                    "sharpe_ratio": "1.98",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
                 },
                 {
                     "strategy_name": "bias45創30日高",
-                    "cumulative_return_3y": "137.28%",
-                    "sharpe_ratio": "1.99",
+                    "cumulative_return_3y": "134.41%",
+                    "sharpe_ratio": "1.96",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 92.41"
+                    "trigger_price_note": "BUY if Close > 92.04"
                 },
                 {
                     "strategy_name": "ppo cr 0 ",
-                    "cumulative_return_3y": "195.34%",
-                    "sharpe_ratio": "1.92",
+                    "cumulative_return_3y": "191.77%",
+                    "sharpe_ratio": "1.91",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
                 },
                 {
                     "strategy_name": "c 大小ma60 1_",
-                    "cumulative_return_3y": "200.44%",
-                    "sharpe_ratio": "1.89",
+                    "cumulative_return_3y": "196.82%",
+                    "sharpe_ratio": "1.87",
                     "current_signal": 0,
                     "status": "EMPTY",
                     "trigger_price_note": "Steady"
@@ -70,14 +70,6 @@
                     "trigger_price_note": "SELL if Close < 666.21 (or >)"
                 },
                 {
-                    "strategy_name": "kd81-5 cr 50",
-                    "cumulative_return_3y": "62.88%",
-                    "sharpe_ratio": "1.44",
-                    "current_signal": 0,
-                    "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 775.37"
-                },
-                {
                     "strategy_name": "kd81-5大小50",
                     "cumulative_return_3y": "62.88%",
                     "sharpe_ratio": "1.44",
@@ -87,6 +79,14 @@
                 },
                 {
                     "strategy_name": "cci(42)大小0 a",
+                    "cumulative_return_3y": "62.88%",
+                    "sharpe_ratio": "1.44",
+                    "current_signal": 0,
+                    "status": "EMPTY",
+                    "trigger_price_note": "BUY if Close > 775.37"
+                },
+                {
+                    "strategy_name": "kd81-5 cr 50",
                     "cumulative_return_3y": "62.88%",
                     "sharpe_ratio": "1.44",
                     "current_signal": 0,
@@ -232,7 +232,7 @@
                     "sharpe_ratio": "0.61",
                     "current_signal": 0,
                     "status": "EMPTY",
-                    "trigger_price_note": "BUY if Close > 31.24"
+                    "trigger_price_note": "BUY if Close > 31.18"
                 }
             ]
         }
