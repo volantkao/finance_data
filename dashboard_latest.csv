@@ -1,0 +1,12 @@
+id,name,value,unit,prev,data_date,light,status,text,updated_at
+leading,台灣領先指標（不含趨勢）,103.076,點,103.258,2026-11-01,red,ok,不含趨勢指數連續下降 2 個月；月增 -0.18%、年增 +3.60%、近6月變化 +0.83 點。歷史值每月會回溯修正,2027-01-01 00:05
+leading_total,台灣領先指標綜合指數,148.514,點,146.509,2026-11-01,gray,ok,對照用，不參與燈號,2027-01-01 00:05
+sofr_iorb,sofr_iorb,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+srf,srf,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+inventory,inventory,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+capex,capex,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+book_to_bill,book_to_bill,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+backlog,backlog,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+margin_m2,margin_m2,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+rhino,rhino,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
+gasm,gasm,,,,,gray,missing,資料抓取失敗,2027-01-01 00:05
