@@ -1,0 +1,27 @@
+name: dashboard
+on:
+  schedule:
+    - cron: "33 23 * * *"   # 台灣時間 07:30（美股收盤後）
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy requests yfinance fredapi plotly matplotlib openpyxl
+      - run: python dashboard_export.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          MPLBACKEND: Agg
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add dashboard_latest.csv dashboard_history.csv
+          git diff --cached --quiet || git commit -m "update dashboard data"
+          git pull --rebase --autostash
+          git push
