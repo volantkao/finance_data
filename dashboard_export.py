@@ -61,15 +61,22 @@ def load_module(name):
 
 
 def fred_key():
-    key = os.environ.get("FRED_API_KEY")
+    """取得 FRED key，並確保只讀 config.json 的模組也拿得到（環境變數優先）。"""
+    env = (os.environ.get("FRED_API_KEY") or "").strip()
     path = os.path.join(HERE, "config.json")
+    cfg = {}
     if os.path.isfile(path):
-        with open(path, "r", encoding="utf-8") as f:
-            return key or json.load(f).get("FRED_API_KEY")
-    if key:  # 部分模組只讀 config.json（Actions 上的暫存檔，請列入 .gitignore）
+        try:
+            with open(path, "r", encoding="utf-8-sig") as f:
+                cfg = json.load(f)
+        except (OSError, ValueError):
+            print("⚠️ config.json 無法讀取")
+    if env and cfg.get("FRED_API_KEY") != env:
+        # 只有在有設環境變數（GitHub Actions）時才寫入；保留其他欄位
+        cfg["FRED_API_KEY"] = env
         with open(path, "w", encoding="utf-8") as f:
-            json.dump({"FRED_API_KEY": key}, f)
-    return key
+            json.dump(cfg, f, ensure_ascii=False)
+    return env or cfg.get("FRED_API_KEY")
 
 
 def row(id_, name, value, unit, prev, date, light, text):
@@ -348,9 +355,11 @@ def main():
             rows += new_rows
             history += new_hist
             print(f"✅ {fn.__name__}")
-        except (Exception, SystemExit) as e:  # 只印類型，避免 API key 進公開 log
+        except (Exception, SystemExit) as e:  # 單一指標失敗不影響其他項目
             failed.append(fn.__name__)
-            print(f"❌ {fn.__name__}: {type(e).__name__}")
+            # 印出錯誤訊息，但先遮掉 API key（log 是公開的）
+            detail = f" — {str(e).replace(key, '***')[:200]}"
+            print(f"❌ {fn.__name__}: {type(e).__name__}{detail}")
             for i in ids:
                 prev = old.get(i)
                 if prev and prev.get("status") != "missing":
