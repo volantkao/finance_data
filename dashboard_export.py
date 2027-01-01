@@ -37,9 +37,9 @@ TZ = timezone(timedelta(hours=8))
 
 # ── 燈號門檻（要調整改這裡）──────────────────────────────
 SOFR_NEAR_ZERO_BPS = -2.0     # 「接近 0」的定義
-SOFR_LONG_DAYS = 5            # 連續正值幾天以上亮紅燈
+SOFR_LONG_DAYS = 4            # 連續正值幾天以上亮紅燈
 SRF_ALERT_BN = 5.0
-MARGIN_HIGH, MARGIN_LOW = 5.0, 3.0
+MARGIN_HIGH, MARGIN_LOW, MARGIN_CHEAP = 5.0, 3.0, 2.5
 GASM_CAUTION, GASM_DANGER = 50, 65
 
 NDC_PAGE = "https://data.gov.tw/dataset/6099"
@@ -90,6 +90,14 @@ def row(id_, name, value, unit, prev, date, light, text):
 def hist(id_, series, n):
     s = series.dropna().tail(n)
     return [{"id": id_, "date": d.strftime("%Y-%m-%d"), "value": round(float(v), 3)} for d, v in s.items()]
+
+
+def avg_text(runs, phase):
+    """runs=[(階段, 月數)]；排除第一段（起點被截斷）與進行中的最後一段。"""
+    d = [m for p, m in runs[1:-1] if p == phase]
+    if not d:
+        return "歷史上沒有完整段落可算平均"
+    return f"歷史上「{phase}」平均 {sum(d) / len(d):.1f} 個月（共 {len(d)} 次，最短 {min(d)}、最長 {max(d)}）"
 
 
 def streak(flags):
@@ -174,6 +182,8 @@ def ind_leading(key):
     light = "yellow" if turned else ("green" if up else "red")
     note = "本月剛轉向，需其他指標確認" if turned else f"連續{'上升' if up else '下降'} {months} 個月"
     text = f"不含趨勢指數{note}；月增 {mom:+.2f}%、年增 {yoy:+.2f}%、近6月變化 {s.iloc[-1] - s.iloc[-7]:+.2f} 點。歷史值每月會回溯修正"
+    advice = "趨勢剛轉向，先等其他指標確認" if turned else ("趨勢向上，不作空" if up else "趨勢向下，不作多")
+    text = f"{advice}\n{text}"
     rows = [row("leading", "台灣領先指標（不含趨勢）", s.iloc[-1], "點", s.iloc[-2], s.index[-1], light, text),
             row("leading_total", "台灣領先指標綜合指數", df["total"].iloc[-1], "點", df["total"].iloc[-2],
                 df.index[-1], "gray", "對照用，不參與燈號")]
@@ -187,10 +197,13 @@ def ind_sofr(key):
     s = d["SOFR_IORB_bps"].round(2)
     days = streak(s > 0)
     v = s.iloc[-1]
-    if days >= SOFR_LONG_DAYS:
-        light, text = "red", f"已連續 {days} 個交易日高於 0，銀行體系資金壓力需高度警戒"
-    elif days:
-        light, text = "yellow", f"已連續 {days} 個交易日高於 0；月底、季底常有短暫尖峰"
+    if days:
+        odds = "影響通常有限" if days == 1 else (
+            "未來下跌機率約 30～40%" if days <= 3 else (
+                "未來下跌機率約 60%" if days <= 6 else "未來下跌機率約 80～88%"))
+        light = "red" if days >= SOFR_LONG_DAYS else "yellow"
+        text = (f"已連續 {days} 個交易日高於 0，{odds}\n"
+                "機率是個人歷史觀察，未經統計驗證；月底、季底常有短暫尖峰")
     elif v >= SOFR_NEAR_ZERO_BPS:
         light, text = "yellow", "接近 0，開始警戒"
     else:
@@ -218,8 +231,10 @@ def ind_inventory(key):
     phase, start, _, months = m.phase_runs(df)[-1]
     light = "red" if "被動加" in phase else ("yellow" if "主動去" in phase else "green")
     last = df.iloc[-1]
-    text = (f"自 {start:%Y-%m} 起，已 {months} 個月；銷售年增 {last['sales_yoy']:+.1f}%、"
-            f"庫存年增 {last['inv_yoy']:+.1f}%（美國）")
+    runs = m.phase_runs(df)
+    text = (f"目前已 {months} 個月（{start:%Y-%m} 起）\n"
+            f"{avg_text([(r[0], r[3]) for r in runs], phase)}；統計自 {runs[0][1]:%Y} 年\n"
+            f"銷售年增 {last['sales_yoy']:+.1f}%、庫存年增 {last['inv_yoy']:+.1f}%（美國）")
     return ([row("inventory", "庫存週期", phase, "", None, df.index[-1], light, text)],
             hist("inventory_inv_yoy", df["inv_yoy"], 120) + hist("inventory_sales_yoy", df["sales_yoy"], 120))
 
@@ -232,8 +247,10 @@ def ind_capex(key):
     cur = m.make_segments(df["phase"])[-1]
     last = df.iloc[-1]
     light = {"擴張": "green", "復甦": "green", "放緩": "yellow", "收縮": "red"}[cur["phase"]]
-    text = (f"自 {cur['start']:%Y-%m} 起，已 {cur['months']} 個月；訂單年增 {last['orders_yoy']:+.1f}%、"
-            f"出貨年增 {last['ship_yoy']:+.1f}%、差距 {last['gap']:+.1f} 百分點（美國）")
+    segs = m.make_segments(df["phase"])
+    text = (f"目前已 {cur['months']} 個月（{cur['start']:%Y-%m} 起）\n"
+            f"{avg_text([(x['phase'], x['months']) for x in segs], cur['phase'])}；統計自 {segs[0]['start']:%Y} 年\n"
+            f"訂單年增 {last['orders_yoy']:+.1f}%、出貨年增 {last['ship_yoy']:+.1f}%、差距 {last['gap']:+.1f} 百分點（美國）")
     if last["raw_phase"] != last["phase"]:
         text += f"；原始判定已轉為{last['raw_phase']}，待確認"
     rows = [row("capex", "資本支出週期", cur["phase"], "", None, df.index[-1], light, text)]
@@ -258,13 +275,20 @@ def ind_margin(key):
     r = m.build_us_ratio_history(rec["full_table"], rec["debit_col"], key)
     s = r.set_index("date")["ratio"] * 100
     v = s.iloc[-1]
-    peak = s.tail(12).max()
-    if v > MARGIN_HIGH:
+    # 一輪循環：上次跌到 MARGIN_LOW 以下之後至今
+    low = s[s <= MARGIN_LOW]
+    cycle = s[s.index > low.index[-1]] if len(low) else s
+    peak = cycle.max() if len(cycle) else v
+    if v <= MARGIN_CHEAP:
+        light, text = "green", f"低於 {MARGIN_CHEAP:g}%：撿便宜的時刻"
+    elif v <= MARGIN_LOW:
+        light, text = "green", f"低於 {MARGIN_LOW:g}%：可以開始建倉"
+    elif peak > MARGIN_HIGH and v < peak:
+        peak_at = cycle.idxmax()
+        light, text = "red", (f"超過 {MARGIN_HIGH:g}% 後已回落（高點 {peak:.2f}%，{peak_at:%Y-%m}）："
+                              "視為泡沫已破，完全不建議作多")
+    elif v > MARGIN_HIGH:
         light, text = "red", f"超過 {MARGIN_HIGH:g}%，高度警戒"
-    elif peak > MARGIN_HIGH:
-        light, text = "red", f"近一年曾超過 {MARGIN_HIGH:g}% 後回落；股市高點可能延後數個月出現"
-    elif v < MARGIN_LOW:
-        light, text = "green", f"低於 {MARGIN_LOW:g}%，歷史上多半接近低檔"
     else:
         light, text = "green", "未達警戒區"
     text += "（個人經驗門檻；FINRA 為月資料）"
