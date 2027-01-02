@@ -100,6 +100,31 @@ def avg_text(runs, phase):
     return f"歷史上「{phase}」平均 {sum(d) / len(d):.1f} 個月（共 {len(d)} 次，最短 {min(d)}、最長 {max(d)}）"
 
 
+INVENTORY_LOOP = ["被動去庫存", "主動加庫存", "被動加庫存", "主動去庫存"]
+CAPEX_LOOP = ["收縮", "復甦", "擴張", "放緩"]
+
+
+def cycle_text(runs, loop, phase, start, months):
+    """循環順序、各階段平均月數、按平均推估本階段結束月份。"""
+    avg = {}
+    for p in loop:
+        d = [m for x, m in runs[1:-1] if x == p]
+        if d:
+            avg[p] = sum(d) / len(d)
+    steps = [f"{'【' + p + '】' if p == phase else p}" + (f" {avg[p]:.0f}個月" if p in avg else "") for p in loop]
+    out = "循環（各階段平均）：" + " → ".join(steps) + " → 再回到開頭"
+    if phase not in loop or phase not in avg:
+        return out
+    nxt = loop[(loop.index(phase) + 1) % len(loop)]
+    length = int(avg[phase] + 0.5)
+    if months >= length:
+        out += f"\n本階段已超過平均長度，隨時可能轉換；照循環下一階段是「{nxt}」"
+    else:
+        end = start + pd.DateOffset(months=length - 1)
+        out += f"\n按平均概估本階段到 {end:%Y-%m} 前後結束；照循環下一階段是「{nxt}」"
+    return out + "（只是概估，實際長短與順序常有出入）"
+
+
 def streak(flags):
     n = 0
     for f in reversed(list(flags)):
@@ -234,6 +259,7 @@ def ind_inventory(key):
     runs = m.phase_runs(df)
     text = (f"目前已 {months} 個月（{start:%Y-%m} 起）\n"
             f"{avg_text([(r[0], r[3]) for r in runs], phase)}；統計自 {runs[0][1]:%Y} 年\n"
+            f"{cycle_text([(r[0], r[3]) for r in runs], INVENTORY_LOOP, phase, start, months)}\n"
             f"銷售年增 {last['sales_yoy']:+.1f}%、庫存年增 {last['inv_yoy']:+.1f}%（美國）")
     return ([row("inventory", "庫存週期", phase, "", None, df.index[-1], light, text)],
             hist("inventory_inv_yoy", df["inv_yoy"], 120) + hist("inventory_sales_yoy", df["sales_yoy"], 120))
@@ -250,6 +276,7 @@ def ind_capex(key):
     segs = m.make_segments(df["phase"])
     text = (f"目前已 {cur['months']} 個月（{cur['start']:%Y-%m} 起）\n"
             f"{avg_text([(x['phase'], x['months']) for x in segs], cur['phase'])}；統計自 {segs[0]['start']:%Y} 年\n"
+            f"{cycle_text([(x['phase'], x['months']) for x in segs], CAPEX_LOOP, cur['phase'], cur['start'], cur['months'])}\n"
             f"訂單年增 {last['orders_yoy']:+.1f}%、出貨年增 {last['ship_yoy']:+.1f}%、差距 {last['gap']:+.1f} 百分點（美國）")
     if last["raw_phase"] != last["phase"]:
         text += f"；原始判定已轉為{last['raw_phase']}，待確認"
